@@ -1,0 +1,242 @@
+{
+  "page_1": {
+    "paleta_colores": ["#FFFFFF", "#000000", "#D9D9D9"],
+    "tipografia": {
+      "principal": "Sans-serif moderna",
+      "secundaria": "Serif clásica",
+      "estilo": "Minimalista y profesional"
+    },
+    "estilo_ilustracion": "No aplica (Diseño basado en texto)",
+    "estructura": "Composición minimalista con enfoque central en el texto sobre fondo blanco",
+    "elementos_decorativos": ["Espacio en blanco", "Línea de corte"],
+    "tono_visual": "Limpio, sobrio, profesional"
+  },
+  "page_2": {
+    "paleta_colores": ["#FFFFFF", "#000000"],
+    "tipografia": {
+      "principal": "Sans-serif negrita (Bold)",
+      "secundaria": "Serif elegante",
+      "estilo": "Corporativo y editorial"
+    },
+    "estilo_ilustracion": "No aplica (Diseño tipográfico)",
+    "estructura": "Jerarquía vertical con el título principal en la parte superior y subtítulo debajo",
+    "elementos_decorativos": ["Divisores invisibles"],
+    "tono_visual": "Informativo, serio, tecnológico"
+  },
+  "page_3": {
+    "paleta_colores": ["#1A1A40", "#00E5FF", "#5B21B6", "#FFFFFF"],
+    "tipografia": {
+      "principal": "Sans-serif geométrica/futurista",
+      "secundaria": "Sans-serif condensada",
+      "estilo": "High-tech y dinámico"
+    },
+    "estilo_ilustracion": "Renderizado 3D de extremidades robóticas hiperrealistas interactuando con una interfaz digital",
+    "estructura": "Composición simétrica con manos robóticas a los costados señalando un panel central flotante",
+    "elementos_decorativos": ["Rejilla de perspectiva (grid)", "Brillos de luz (lens flare)", "Marcos de interfaz de usuario (UI)", "Degradados de neón"],
+    "tono_visual": "Futurista, tecnológico, innovador"
+  },
+  "page_4": {
+    "paleta_colores": ["#0B132B", "#5BC0BE", "#FFFFFF", "#3A506B"],
+    "tipografia": {
+      "principal": "Sans-serif minimalista",
+      "secundaria": "Sans-serif ligera",
+      "estilo": "Científico y sofisticado"
+    },
+    "estilo_ilustracion": "Ilustración digital detallada de un perfil humanoide robótico con el cerebro expuesto mostrando circuitos brillantes",
+    "estructura": "Primer plano lateral (perfil) del sujeto ocupando la mayor parte del encuadre, con texto alineado a un costado",
+    "elementos_decorativos": ["Nodos de red (red neuronal)", "Circuitos integrados", "Partículas de luz", "Desenfoque de fondo"],
+    "tono_visual": "Analítico, vanguardista, inteligente"
+  },
+  "page_5": {
+    "paleta_colores": ["#FFFFFF", "#000000"],
+    "tipografia": {
+      "principal": "Sans-serif de alto impacto",
+      "secundaria": "Sans-serif regular",
+      "estilo": "Directo y audaz"
+    },
+    "estilo_ilustracion": "No aplica (Portada de sección)",
+    "estructura": "Centrado tipográfico sobre fondo neutro",
+    "elementos_decorativos": ["Bloques de color"],
+    "tono_visual": "Seguro, técnico, urgente"
+  },
+  "page_6": {
+    "paleta_colores": ["#FFB7C5", "#FF7F50", "#FFFFFF", "#F0EAD6"],
+    "tipografia": {
+      "principal": "Sans-serif redondeada y gruesa",
+      "secundaria": "Sans-serif ligera",
+      "estilo": "Abstracto y suave"
+    },
+    "estilo_ilustracion": "Arte digital abstracto con cintas translúcidas de colores cálidos que rodean una tarjeta central flotante",
+    "estructura": "Composición dinámica con movimiento radial hacia el centro",
+    "elementos_decorativos": ["Cintas 3D", "Transparencias", "Sombras suaves", "Marcas de encuadre fotográfico"],
+    "tono_visual": "Inspirador, creativo, etéreo"
+  },
+  "page_7": {
+    "paleta_colores": ["#FFFFFF", "#E0E0E0", "#000000"],
+    "tipografia": {
+      "principal": "Sans-serif funcional",
+      "secundaria": "Monospace (para datos)",
+      "estilo": "Estructurado y educativo"
+    },
+    "estilo_ilustracion": "Diseño de interfaz de documento o plantilla",
+    "estructura": "Disposición tipo cuadrícula para toma de notas o revisión de libros",
+    "elementos_decorativos": ["Líneas horizontales", "Cajas de texto", "Numeración"],
+    "tono_visual": "Organizado, académico, útil"
+  },
+  "page_8": {
+    "paleta_colores": ["#FFD700", "#000000", "#FFFFFF"],
+    "tipografia": {
+      "principal": "Display tipo bloque (Comic style)",
+      "secundaria": "Sans-serif negrita",
+      "estilo": "Lúdico y llamativo"
+    },
+    "estilo_ilustracion": "Estilo de arte pop o cómic con alto contraste",
+    "estructura": "Título dominante en la parte superior con énfasis en palabras clave de gran tamaño",
+    "elementos_decorativos": ["Bordes gruesos", "Signos de exclamación", "Efectos de sombreado"],
+    "tono_visual": "Divertido, enérgico, juvenil"
+  },
+  "page_9": {
+    "paleta_colores": ["#00BFFF", "#FFFFFF", "#F5F5DC", "#808080"],
+    "tipografia": {
+      "principal": "Sans-serif condensada",
+      "secundaria": "Sans-serif ligera (cuerpo de texto)",
+      "estilo": "Editorial de concienciación"
+    },
+    "estilo_ilustracion": "Fotografía o renderizado de temática ambiental (hielo/ártico)",
+    "estructura": "Titulares grandes con bloques de datos estadísticos superpuestos",
+    "elementos_decorativos": ["Textura de hielo", "Icono de advertencia", "Espaciado amplio"],
+    "tono_visual": "Informativo, urgente, ambiental"
+  },
+  "page_10": {
+    "paleta_colores": ["#4B2C20", "#D2691E", "#FFFFFF", "#000000"],
+    "tipografia": {
+      "principal": "Sans-serif moderna",
+      "secundaria": "Serif cursiva (para énfasis)",
+      "estilo": "Gastronómico y editorial"
+    },
+    "estilo_ilustracion": "Fotografía de producto (comida) en alta resolución con enfoque en texturas",
+    "estructura": "Imagen de pastel de chocolate en el centro con texto lateral y un círculo distintivo para el volumen",
+    "elementos_decorativos": ["Círculo flotante (badge)", "Goteo de chocolate", "Fondo de color sólido"],
+    "tono_visual": "Apetitoso, casero, elegante"
+  },
+  "page_11": {
+    "paleta_colores": ["#AEEEEE", "#FFB6C1", "#F0FFF0", "#000000"],
+    "tipografia": {
+      "principal": "Serif estilizada (tipo revista de moda)",
+      "secundaria": "Sans-serif geométrica",
+      "estilo": "Vanguardista y chic"
+    },
+    "estilo_ilustracion": "Fotografía de moda con tratamiento de color tipo pastel y collage",
+    "estructura": "Superposición de retratos con el título de la revista integrado en la parte superior",
+    "elementos_decorativos": ["Código de barras", "Marcos de color", "Efecto de capas"],
+    "tono_visual": "Juvenil, artístico, moderno"
+  },
+  "page_12": {
+    "paleta_colores": ["#800020", "#FFA500", "#FFFFFF", "#000000"],
+    "tipografia": {
+      "principal": "Serif elegante y delgada",
+      "secundaria": "Script (manuscrita)",
+      "estilo": "Rebelde y sofisticado"
+    },
+    "estilo_ilustracion": "Fotografía de retrato con iluminación dramática y actitud cinematográfica",
+    "estructura": "Imagen a sangre (full bleed) con texto manuscrito superpuesto en la parte inferior",
+    "elementos_decorativos": ["Filtro de color cálido", "Tipografía manuscrita fluida"],
+    "tono_visual": "Audaz, expresivo, editorial"
+  },
+  "page_13": {
+    "paleta_colores": ["#E1AD01", "#000000", "#F0E68C", "#FFFFFF"],
+    "tipografia": {
+      "principal": "Sans-serif extra negrita (Extra Bold)",
+      "secundaria": "Sans-serif regular",
+      "estilo": "Narrativo e ilustrativo"
+    },
+    "estilo_ilustracion": "Ilustración surrealista y detallada que brota de un libro abierto, mostrando un rostro y el mundo",
+    "estructura": "Ilustración central compleja con burbuja de diálogo para el título secundario",
+    "elementos_decorativos": ["Burbuja de texto (speech bubble)", "Elementos flotantes (planetas, estrellas)", "Degradados suaves"],
+    "tono_visual": "Imaginativo, literario, soñador"
+  },
+  "page_14": {
+    "paleta_colores": ["#000000", "#FFD700", "#FFFFFF", "#2F4F4F"],
+    "tipografia": {
+      "principal": "Script/Cursiva elegante",
+      "secundaria": "Sans-serif con mucho espaciado (tracking)",
+      "estilo": "Festivo y formal"
+    },
+    "estilo_ilustracion": "Fondo fotográfico desenfocado con luces tipo bokeh",
+    "estructura": "Composición centrada con jerarquía clara de fecha y lugar",
+    "elementos_decorativos": ["Destellos de estrellas", "Líneas divisorias finas", "Efecto bokeh"],
+    "tono_visual": "Celebratorio, nocturno, elegante"
+  },
+  "page_15": {
+    "paleta_colores": ["#FFFF00", "#FF0000", "#000000", "#FFFFFF"],
+    "tipografia": {
+      "principal": "Sans-serif de impacto (Impact style)",
+      "secundaria": "Sans-serif estándar",
+      "estilo": "Promocional y comercial"
+    },
+    "estilo_ilustracion": "Collage de fotografías circulares de comida sobre fondo vibrante",
+    "estructura": "Disposición diagonal dividida en dos: imágenes arriba, información de contacto abajo",
+    "elementos_decorativos": ["Iconos de oferta ($30)", "Líneas de explosión (sunburst)", "Botón de acción (Order Now)"],
+    "tono_visual": "Llamativo, comercial, activo"
+  },
+  "page_16": {
+    "paleta_colores": ["#000000", "#00BFFF", "#FFFFFF"],
+    "tipografia": {
+      "principal": "Sans-serif geométrica moderna",
+      "secundaria": "Sans-serif ligera",
+      "estilo": "Identidad corporativa"
+    },
+    "estilo_ilustracion": "Logo vectorial de una doble hélice de ADN estilizada dentro de un círculo",
+    "estructura": "Logo centrado sobre fondo negro sólido",
+    "elementos_decorativos": ["Círculo incompleto", "Nodos circulares en el ADN"],
+    "tono_visual": "Tecnológico, médico, minimalista"
+  },
+  "page_17": {
+    "paleta_colores": ["#0077BE", "#FFFFFF", "#F5F5DC", "#FF69B4"],
+    "tipografia": {
+      "principal": "Serif clásica de gran tamaño (Trajan style)",
+      "secundaria": "Sans-serif limpia para bloques laterales",
+      "estilo": "Revista de viajes premium"
+    },
+    "estilo_ilustracion": "Fotografía de paisaje de alta calidad (Santorini, Grecia)",
+    "estructura": "Imagen de fondo completa con bloques de texto alineados a la izquierda y un sello de guía abajo",
+    "elementos_decorativos": ["Sello circular (badge)", "Flores de buganvilla enmarcando la esquina", "Líneas sutiles"],
+    "tono_visual": "Aspiracional, soleado, cultural"
+  },
+  "page_18": {
+    "paleta_colores": ["#E67E22", "#FFFFFF", "#000000"],
+    "tipografia": {
+      "principal": "Serif decorativa",
+      "secundaria": "Sans-serif",
+      "estilo": "Étnico y editorial"
+    },
+    "estilo_ilustracion": "Retrato fotográfico con textura artística o granulada",
+    "estructura": "Retrato de primer plano ocupando la mayor parte de la página",
+    "elementos_decorativos": ["Bordes estilizados", "Filtro de tono tierra"],
+    "tono_visual": "Cálido, humano, artístico"
+  },
+  "page_19": {
+    "paleta_colores": ["#2D5A27", "#F39C12", "#FFFFFF", "#E74C3C"],
+    "tipografia": {
+      "principal": "Serif moderna y ancha",
+      "secundaria": "Sans-serif minimalista",
+      "estilo": "Bienestar y estilo de vida"
+    },
+    "estilo_ilustracion": "Ilustración digital de una mujer con flores y hojas integradas en su cabello y entorno, estilo artístico",
+    "estructura": "Imagen central artística con titulares laterales que siguen la verticalidad del diseño",
+    "elementos_decorativos": ["Ilustraciones botánicas", "Círculo solar de fondo", "Código de barras"],
+    "tono_visual": "Sereno, consciente, natural"
+  },
+  "page_20": {
+    "paleta_colores": ["#2980B9", "#FFFFFF", "#D35400", "#F1C40F"],
+    "tipografia": {
+      "principal": "Serif clásica y autoritaria",
+      "secundaria": "Sans-serif para guías",
+      "estilo": "Editorial de viajes clásica"
+    },
+    "estilo_ilustracion": "Fotografía pintoresca de una ciudad europea junto a un río (Florencia)",
+    "estructura": "Paisaje urbano completo con múltiples llamadas de texto (callouts) para consejos y secciones",
+    "elementos_decorativos": ["Icono de maleta", "Sello circular de 'Guía Completa'", "Letrero de menú de café"],
+    "tono_visual": "Explorador, histórico, acogedor"
+  }
+}
